@@ -1,0 +1,16 @@
+<html><head><title>Latihan 20 - Faktorial & Deret</title></head>
+<body>
+<script language="JavaScript">
+function faktorial(n){ var h=1; for(var i=1;i<=n;i++){h*=i;} return h; }
+function hitung(){
+  var n=parseInt(document.f.n.value);
+  var fak=faktorial(n);
+  var sum=0; for(var i=1;i<=n;i++){ sum+=i; }
+  alert("Faktorial("+n+") = "+fak+"\nJumlah deret 1.."+n+" = "+sum);
+}
+</script>
+<form name="f">
+Masukkan N: <input type="text" name="n"><br>
+<input type="button" value="Hitung" onclick="hitung()">
+</form>
+</body></html>

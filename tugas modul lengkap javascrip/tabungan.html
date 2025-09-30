@@ -1,0 +1,19 @@
+<html><head><title>Latihan 21 - Tabungan</title></head>
+<body>
+<script language="JavaScript">
+function hitung(){
+  var saldo=parseFloat(document.f.saldo.value);
+  var bunga=parseFloat(document.f.bunga.value)/100;
+  var waktu=parseInt(document.f.waktu.value);
+  var txt="";
+  for(var i=1;i<=waktu;i++){ saldo=saldo+(saldo*bunga); txt+="Saldo bulan "+i+" = Rp."+saldo+"\n"; }
+  alert(txt);
+}
+</script>
+<form name="f">
+Saldo: <input type="text" name="saldo" value="100000"><br>
+Bunga (%): <input type="text" name="bunga" value="10"><br>
+Waktu (bulan): <input type="text" name="waktu" value="3"><br>
+<input type="button" value="Hitung" onclick="hitung()">
+</form>
+</body></html>

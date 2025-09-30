@@ -1,0 +1,33 @@
+<html><head><title>Latihan 6 - Travel Bintang Abadi</title></head>
+<body>
+<script language="JavaScript">
+function hitungtotal() {
+  var tujuan = document.fform.itujuan.value;
+  var jumlahtiket = parseFloat(document.fform.ijumlah.value);
+  var ht = 0.0, sub = 0.0, diskon = 0.0, total = 0.0;
+  if (tujuan=="Jakarta") ht=100000;
+  else if (tujuan=="Cirebon") ht=150000;
+  else ht=200000;
+  sub = jumlahtiket * ht;
+  if (document.fform.imember.checked) diskon = 0.1 * sub;
+  total = sub - diskon;
+  document.fform.otiket.value = ht;
+  document.fform.osub.value = sub;
+  document.fform.odiskon.value = diskon;
+  document.fform.ototal.value = total;
+}
+</script>
+<form name="fform">
+<h2>Travel Bintang Abadi</h2>
+Nama: <input type="text" name="inama"><br>
+Tujuan: <select name="itujuan"><option>Jakarta</option><option>Cirebon</option><option>Tasikmalaya</option></select><br>
+Jumlah Tiket: <input type="text" name="ijumlah"><br>
+Member: <input type="checkbox" name="imember">Ya<br>
+Harga Tiket: <input type="text" name="otiket"><br>
+Sub Total: <input type="text" name="osub"><br>
+Diskon: <input type="text" name="odiskon"><br>
+Total Bayar: <input type="text" name="ototal"><br>
+<input type="button" value="Hitung" onclick="hitungtotal()">
+<input type="reset" value="Ulang">
+</form>
+</body></html>

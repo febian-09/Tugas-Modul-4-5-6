@@ -1,0 +1,25 @@
+<html><head><title>Latihan 18 - Form Input Lengkap</title></head>
+<body>
+<script language="JavaScript">
+function kirim() {
+  var nim=document.f.nim.value;
+  var nama=document.f.nama.value;
+  var jk=(document.f.jk[0].checked)?"Laki-laki":"Perempuan";
+  var agama=document.f.agama.value;
+  var status=document.f.status.value;
+  var jurusan=document.f.jurusan.value;
+  var komentar=document.f.komentar.value;
+  alert("NIM: "+nim+"\nNama: "+nama+"\nJK: "+jk+"\nAgama: "+agama+"\nStatus: "+status+"\nJurusan: "+jurusan+"\nKomentar: "+komentar);
+}
+</script>
+<form name="f">
+NIM: <input type="text" name="nim"><br>
+Nama: <input type="text" name="nama"><br>
+JK: <input type="radio" name="jk">Laki-laki <input type="radio" name="jk">Perempuan<br>
+Agama: <select name="agama"><option>Islam</option><option>Kristen</option><option>Hindu</option><option>Budha</option></select><br>
+Status: <select name="status"><option>Single</option><option>Menikah</option></select><br>
+Jurusan: <select name="jurusan"><option>TI</option><option>MI</option><option>SI</option></select><br>
+Komentar:<br><textarea name="komentar"></textarea><br>
+<input type="button" value="Kirim" onclick="kirim()">
+</form>
+</body></html>

@@ -1,0 +1,26 @@
+<html><head><title>Latihan 19 - Travel Bintang Abadi 2</title></head>
+<body>
+<script language="JavaScript">
+function hitung() {
+  var tujuan=document.f.tujuan.value;
+  var kelas=document.f.kelas.value;
+  var jml=parseFloat(document.f.jml.value);
+  var harga=0;
+  if (tujuan=="Jakarta") { if(kelas=="Eksekutif") harga=70000; else if(kelas=="Bisnis") harga=40000; else harga=10000; }
+  else if (tujuan=="Solo") { if(kelas=="Eksekutif") harga=80000; else if(kelas=="Bisnis") harga=50000; else harga=20000; }
+  else { if(kelas=="Eksekutif") harga=90000; else if(kelas=="Bisnis") harga=60000; else harga=30000; }
+  var sub=harga*jml;
+  var diskon=document.f.member.checked?0.1*sub:0;
+  var total=sub-diskon;
+  alert("Harga Tiket: "+harga+"\nSubTotal: "+sub+"\nDiskon: "+diskon+"\nTotal: "+total);
+}
+</script>
+<form name="f">
+Nama: <input type="text" name="nama"><br>
+Tujuan: <select name="tujuan"><option>Jakarta</option><option>Solo</option><option>Surabaya</option></select><br>
+Kelas: <select name="kelas"><option>Eksekutif</option><option>Bisnis</option><option>Ekonomi</option></select><br>
+Jumlah Tiket: <input type="text" name="jml"><br>
+Member: <input type="checkbox" name="member">Ya<br>
+<input type="button" value="Hitung" onclick="hitung()">
+</form>
+</body></html>

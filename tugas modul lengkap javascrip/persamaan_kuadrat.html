@@ -1,0 +1,23 @@
+<html><head><title>Latihan 25 - Persamaan Kuadrat</title></head>
+<body>
+<script language="JavaScript">
+function hitung(){
+  var a=parseFloat(document.f.a.value);
+  var b=parseFloat(document.f.b.value);
+  var c=parseFloat(document.f.c.value);
+  var d=(b*b)-(4*a*c);
+  if(d<0) alert("Tidak ada akar real");
+  else{
+    var x1=(-b+Math.sqrt(d))/(2*a);
+    var x2=(-b-Math.sqrt(d))/(2*a);
+    alert("Akar-akar: x1="+x1+", x2="+x2);
+  }
+}
+</script>
+<form name="f">
+a: <input type="text" name="a"><br>
+b: <input type="text" name="b"><br>
+c: <input type="text" name="c"><br>
+<input type="button" value="Hitung" onclick="hitung()">
+</form>
+</body></html>

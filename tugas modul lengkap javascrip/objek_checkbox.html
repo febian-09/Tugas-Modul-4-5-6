@@ -1,0 +1,18 @@
+<html><head><title>Latihan 4 - Objek Checkbox</title></head>
+<body>
+<script language="JavaScript">
+function cek_hobby(form) {
+  var ket = "";
+  if (form.bola.checked == true) ket += "Nonton Bola ";
+  if (form.tv.checked == true) ket += "Nonton TV ";
+  alert("Hobby anda: " + ket);
+}
+</script>
+<form>
+<h2>Memasukkan Data Dengan Objek Checkbox</h2>
+<input type="checkbox" value="ON" name="bola">Nonton Sepak Bola<br>
+<input type="checkbox" value="ON" name="tv">Nonton televisi<br>
+<input type="button" value="CONFIRM" onclick="cek_hobby(this.form)">
+<input type="reset" value="RESET">
+</form>
+</body></html>
